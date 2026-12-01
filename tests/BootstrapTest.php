@@ -15,7 +15,7 @@ class BootstrapTest extends TestCase
 {
     public function testOverride(): void
     {
-        $app = $this->createMock(console\Application::class);
+        $app = $this->createStub(console\Application::class);
         $app->controllerMap = [
             'foo' => 'bar',
             'bar' => 'foo',
@@ -34,7 +34,7 @@ class BootstrapTest extends TestCase
 
     public function testNoOverride(): void
     {
-        $app = $this->createMock(console\Application::class);
+        $app = $this->createStub(console\Application::class);
         $app->controllerMap = [
             'foo' => 'bar',
             'bar' => 'foo',
@@ -53,7 +53,7 @@ class BootstrapTest extends TestCase
 
     public function testNonConsoleAppliocation(): void
     {
-        $app = $this->createMock(base\Application::class);
+        $app = $this->createStub(base\Application::class);
         $app->controllerMap = [
             'foo' => 'bar',
         ];
