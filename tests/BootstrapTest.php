@@ -64,7 +64,7 @@ class BootstrapTest extends TestCase
         ];
         $bootstrap->bootstrap($app);
         $this->assertEquals([
-            'foo' => 'bar'
+            'foo' => 'bar',
         ], $app->controllerMap);
     }
 }
