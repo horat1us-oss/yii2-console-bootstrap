@@ -2,3 +2,6 @@
 /.phpunit.cache
 coverage.xml
 .idea/
+.php-cs-fixer.cache
+.phpunit.result.cache
+.phpunit.cache/
